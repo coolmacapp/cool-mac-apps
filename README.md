@@ -200,6 +200,9 @@ A collection organized by each app’s primary category. Each entry includes a c
 
 ### Video
 
+- **VidFinder** - Organizes video footage across local folders, external drives, and cloud storage with on-device AI search, tags, and thumbnail previews.  
+  [Official website](https://vidfinder.io/)
+
 - **Vidyst** - A video production app for 4K recording, live streaming, and podcasts with simultaneous horizontal and vertical video output.  
   [Official website](https://www.vidyst.com/) · [Read more](https://coolmac.app/apps/vidyst)
 
