@@ -126,6 +126,9 @@ A collection organized by each app’s primary category. Each entry includes a c
 - **Monocle** - Helps you concentrate on the active Mac window by blurring distracting background windows while keeping your current work visible.  
   [Official website](https://trymonocle.app/) · [Read more](https://coolmac.app/apps/monocle)
 
+- **Slashtype** - Native Swift menu-bar text expander that syncs one cloud snippet library across multiple Macs and expands /keywords in any app, including terminals.  
+  [Official website](https://slashtype.co)
+
 - **Soulver** - A notepad-style calculator that solves written math as you type, with linked results, reusable variables, and unit and currency conversions.  
   [Official website](https://soulver.app/) · [Read more](https://coolmac.app/apps/soulver)
 
