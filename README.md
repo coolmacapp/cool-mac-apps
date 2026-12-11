@@ -87,6 +87,9 @@ A collection organized by each app’s primary category. Each entry includes a c
 - **DigUp** - Searches local photos, PDFs, recordings, videos, and code using the content inside those files rather than only their filenames.  
   [Official website](https://github.com/ARahim3/DigUp) · [Read more](https://coolmac.app/apps/digup)
 
+- **DirDeck** - Native macOS file workspace with multi-pane tabs, fast local search, archive editing, file mind map, image and PDF tools, disk cleanup, and a 7-day free trial.  
+  [Official website](https://dirdeck.com/en/)
+
 - **KarmaDisk** - Visualizes Mac storage, locates duplicate files, and helps clean up space, including lossless compression of supported photos.  
   [Official website](https://www.karmadisk.eu/) · [Read more](https://coolmac.app/apps/karmadisk)
 
