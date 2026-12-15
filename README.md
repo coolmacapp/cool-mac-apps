@@ -107,6 +107,9 @@ A collection organized by each app’s primary category. Each entry includes a c
 - **NotchNook** - Adds a utility panel around the MacBook notch for controlling music, checking calendars, taking notes, setting timers, and holding files.  
   [Official website](https://getnotchnook.com/) · [Read more](https://coolmac.app/apps/notchnook)
 
+- **Rename Desktops** - Menu bar app that gives each Mac desktop its own name and one of nine colors, shown in Mission Control in place of the default label.  
+  [Official website](https://renamedesktops.com)
+
 ### Notes & Knowledge
 
 - **Resurf** - Organizes saved bookmarks, notes, screenshots, and PDFs in a local-first Mac library with full-text search and optional iCloud sync.  
