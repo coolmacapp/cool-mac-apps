@@ -159,6 +159,9 @@ A collection organized by each app’s primary category. Each entry includes a c
 
 ### System Utilities
 
+- **Atlas Care Core** - Read-only macOS command-line tool that samples CPU activity, memory pressure, swap and available storage while a Mac feels slow, then explains what it measured.  
+  [Official website](https://ailabz.ai/atlas-care)
+
 - **Alcove** - Adds Dynamic Island-style interactions to the MacBook notch, including live activity updates, notifications, and media playback controls.  
   [Official website](https://tryalcove.com/) · [Read more](https://coolmac.app/apps/alcove)
 
