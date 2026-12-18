@@ -73,6 +73,9 @@ A collection organized by each app’s primary category. Each entry includes a c
 
 ### Developer Tools
 
+- **Dogoyoko** - A little animated desktop pet dog that lives on the Mac Dock, types along as you work, and barks "Woof! Done!" when an AI coding agent finishes.  
+  [Official website](https://dogoyoko.com/)
+
 - **Kitbar** - Shows deployment statuses, code checks, payments, and AI coding-tool usage in a slim desktop status bar with quick details from connected services.  
   [Official website](https://kitbar.io/) · [Read more](https://coolmac.app/apps/kitbar)
 
