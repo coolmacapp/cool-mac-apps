@@ -34,6 +34,9 @@ A collection organized by each app’s primary category. Each entry includes a c
 
 ### AI
 
+- **Alopo** - Helps adults practise spoken English with an AI conversation partner that runs on Apple silicon Macs and offers optional corrections.  
+  [Official website](https://tryalopo.com/)
+
 - **Nativ** - Runs open AI models locally on your Mac with a chat interface, live usage analytics, and integrations for coding agents.  
   [Official website](https://blaizzy.github.io/nativ/) · [Read more](https://coolmac.app/apps/nativ)
 
