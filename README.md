@@ -112,6 +112,9 @@ A collection organized by each app’s primary category. Each entry includes a c
 
 ### Notes & Knowledge
 
+- **ReMynd** - macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.  
+  [Official website](https://remyndai.com/)
+
 - **Resurf** - Organizes saved bookmarks, notes, screenshots, and PDFs in a local-first Mac library with full-text search and optional iCloud sync.  
   [Official website](https://resurf.so/) · [Read more](https://coolmac.app/apps/resurf)
 
