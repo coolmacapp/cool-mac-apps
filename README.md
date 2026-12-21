@@ -198,6 +198,9 @@ A collection organized by each app’s primary category. Each entry includes a c
 - **Shortap** - Lets you trigger supported MacBook actions and Apple Shortcuts by tapping designated areas on either side of the laptop.  
   [Official website](https://shortap.app/) · [Read more](https://coolmac.app/apps/shortap)
 
+- **TripleClick** - Turns a three-finger click on the Mac trackpad into a middle click, with an optional middle-drag that leaves three-finger swipes to macOS.  
+  [Official website](https://github.com/wilu222/tripleclick)
+
 - **UTM** - Runs Windows, Linux, macOS, and older operating systems in virtual machines on a Mac, with support for Apple silicon and Intel hardware.  
   [Official website](https://getutm.app/) · [Read more](https://coolmac.app/apps/getutm)
 
