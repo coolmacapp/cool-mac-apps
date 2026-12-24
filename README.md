@@ -216,6 +216,9 @@ A collection organized by each app’s primary category. Each entry includes a c
 
 ### Writing
 
+- **DictaFlow** - A macOS dictation app that inserts speech at the cursor and supports a custom vocabulary and local offline transcription.  
+  [Official website](https://dictaflow.io)
+
 - **Superwhisper** - An AI dictation app for macOS with offline transcription support, configurable writing modes, and tools for taking meeting notes.  
   [Official website](https://superwhisper.com/) · [Read more](https://coolmac.app/apps/superwhisper)
 
