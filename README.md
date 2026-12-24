@@ -34,6 +34,9 @@ A collection organized by each app’s primary category. Each entry includes a c
 
 ### AI
 
+- **AiBOX** - Portable single-file macOS installer that downloads, verifies, and configures 48 desktop AI apps through guided setup.  
+  [Official website](https://aibox.im/)
+
 - **Nativ** - Runs open AI models locally on your Mac with a chat interface, live usage analytics, and integrations for coding agents.  
   [Official website](https://blaizzy.github.io/nativ/) · [Read more](https://coolmac.app/apps/nativ)
 
