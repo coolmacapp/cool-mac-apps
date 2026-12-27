@@ -68,6 +68,9 @@ A collection organized by each app’s primary category. Each entry includes a c
 - **Kite (kite.new)** - Design canvas for macOS where AI agents connect through a hosted MCP server and draw editable layers in the same file the team edits.  
   [Official website](https://kite.new)
 
+- **Linger** - Local-first visual reference library and moodboard canvas for macOS with color and OCR search, read-only Eagle/mymind import, DESIGN.md export, and local stdio MCP.  
+  [Official website](https://withlinger.com/) · [Read more](https://coolmac.app/apps/linger)
+
 - **Refbox** - Keeps visual references such as photos, videos, and 3D models visible while you work in other creative applications on your Mac.  
   [Official website](https://ref.box/) · [Read more](https://coolmac.app/apps/refbox)
 
