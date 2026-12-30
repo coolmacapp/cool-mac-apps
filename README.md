@@ -216,6 +216,9 @@ A collection organized by each app’s primary category. Each entry includes a c
 
 ### Writing
 
+- **Folia for Mac** - Edits Markdown files with inline formatting and lets you keep a note above other apps while reading a reference or taking meeting notes.  
+  [Official website](https://www.foliapad.com/)
+
 - **Superwhisper** - An AI dictation app for macOS with offline transcription support, configurable writing modes, and tools for taking meeting notes.  
   [Official website](https://superwhisper.com/) · [Read more](https://coolmac.app/apps/superwhisper)
 
