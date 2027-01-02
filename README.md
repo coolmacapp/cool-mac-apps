@@ -201,6 +201,9 @@ A collection organized by each app’s primary category. Each entry includes a c
 - **UTM** - Runs Windows, Linux, macOS, and older operating systems in virtual machines on a Mac, with support for Apple silicon and Intel hardware.  
   [Official website](https://getutm.app/) · [Read more](https://coolmac.app/apps/getutm)
 
+- **Zampino** - Menu bar app that lets an iPhone act as trackpad and keyboard for the Mac, show its screen live, launch apps, transfer files, and put it to sleep.  
+  [Official website](https://getzampino.com/en/)
+
 ### Video
 
 - **VidFinder** - Organizes video footage across local folders, external drives, and cloud storage with on-device AI search, tags, and thumbnail previews.  
